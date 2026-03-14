@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <h1>Tech Knowledge Quiz</h1>
+        </header>
+        
+        <div id="quiz-area">
+            <h2 id="question">Question text placeholder</h2>
+            <div id="options-container" class="options-grid">
+                <!-- Options will be dynamically injected here -->
+            </div>
+            <button id="next-btn" class="btn" disabled>Next Question</button>
+        </div>
+
+        <div id="result-area" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <p>Your final score is: <span id="score"></span> out of <span id="total-questions"></span></p>
+            <button id="restart-btn" class="btn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
